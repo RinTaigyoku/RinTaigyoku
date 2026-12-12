@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="322" height="76" viewBox="0 0 322 76" fill="none">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="322" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161920"/>
+      <stop offset="100%" stop-color="#101217"/>
+    </linearGradient>
+    <style>
+      .f-mono { font-family: 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace; }
+      .f-cjk  { font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="321" height="75" rx="2" fill="url(#cbg)" stroke="rgba(241,240,236,0.16)" stroke-width="1"/>
+  <rect x="1" y="1" width="4" height="74" fill="#f1f0ec" fill-opacity="0.45"/>
+  <text x="24" y="43" class="f-mono" font-size="12" font-weight="700" fill="#747780">02</text>
+  <line x1="50" y1="20" x2="50" y2="56" stroke="rgba(241,240,236,0.16)" stroke-width="1"/>
+  <text x="66" y="34" class="f-cjk" font-size="16" font-weight="700" letter-spacing="1.2" fill="#f1f0ec">闲鱼店铺</text>
+  <text x="66" y="54" class="f-mono" font-size="9.5" letter-spacing="1.4" fill="#b4b3ad">SHOP  ·  XIANYU STORE</text>
+  <text x="296" y="43" text-anchor="end" class="f-mono" font-size="16" fill="#f1f0ec">↗</text>
+</svg>
