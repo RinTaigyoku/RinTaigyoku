@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="322" height="80" viewBox="0 0 322 80" fill="none">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="322" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161920"/>
+      <stop offset="100%" stop-color="#101217"/>
+    </linearGradient>
+    <style>
+      .f-mono { font-family: 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace; }
+      .f-cjk  { font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="321" height="79" rx="2" fill="url(#cbg)" stroke="rgba(241,240,236,0.17)" stroke-width="1"/>
+  <rect x="1" y="1" width="4" height="78" fill="#f1f0ec" fill-opacity="0.52"/>
+  <path d="M 308 8 L 314 8 L 314 14" stroke="rgba(241,240,236,0.17)" stroke-width="1"/>
+  <path d="M 308 72 L 314 72 L 314 66" stroke="rgba(241,240,236,0.17)" stroke-width="1"/>
+  
+  <text x="23" y="45" class="f-mono" font-size="13" font-weight="700" fill="#bab9b3">03</text>
+  <line x1="50" y1="18" x2="50" y2="62" stroke="rgba(241,240,236,0.17)" stroke-width="1"/>
+  <text x="66" y="35" class="f-cjk" font-size="16.5" font-weight="700" letter-spacing="1.4" fill="#f1f0ec">主页仓库</text>
+  <text x="66" y="57" class="f-mono" font-size="10.5" letter-spacing="1.2" fill="#bab9b3">REPO  ·  ARKNIGHTS-T2D</text>
+  <text x="296" y="46" text-anchor="end" class="f-mono" font-size="17" font-weight="700" fill="#f1f0ec">↗</text>
+</svg>
