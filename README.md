@@ -18,9 +18,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/rhine/dossier-dark-v2.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/rhine/dossier-light-v2.svg" />
-    <img alt="01 // Personnel Dossier — RinTaigyoku" src="./assets/rhine/dossier-dark-v2.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/rhine/dossier-dark-v3.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/rhine/dossier-light-v3.svg" />
+    <img alt="01 // Personnel Dossier — RinTaigyoku" src="./assets/rhine/dossier-dark-v3.svg" width="100%" />
   </picture>
 </div>
 
