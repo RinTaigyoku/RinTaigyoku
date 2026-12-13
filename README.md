@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://rintaigyoku.github.io/" target="_blank" rel="noopener noreferrer">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/rhine/banner-dark-v3.webp" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/rhine/banner-light-v3.webp" />
-      <img alt="RinTaigyoku // Arknights-T2D Rhine Lab Animated Banner" src="./assets/rhine/banner-dark-v3.webp" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/rhine/banner-dark-v4.webp" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/rhine/banner-light-v4.webp" />
+      <img alt="RinTaigyoku // Arknights-T2D Rhine Lab Animated Banner" src="./assets/rhine/banner-dark-v4.webp" width="100%" />
     </picture>
   </a>
 </div>
